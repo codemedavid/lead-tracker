@@ -237,3 +237,4 @@ The app provides detailed sync status indicators:
 ## License
 
 MIT
+# lead-tracker
